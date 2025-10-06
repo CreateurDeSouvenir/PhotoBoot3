@@ -1,0 +1,97 @@
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: linear-gradient(90deg, #D4AF37, #ffffff);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #fff;
+    text-shadow: 1px 1px 2px #00000033;
+}
+
+.slogan {
+    font-size: 1.2em;
+    color: #fff;
+    text-shadow: 1px 1px 2px #00000033;
+}
+
+main {
+    padding: 20px;
+}
+
+.intro h2 {
+    font-size: 2em;
+    color: #D4AF37;
+}
+
+.gallery {
+    margin-top: 40px;
+}
+
+.gallery h2 {
+    color: #D4AF37;
+}
+
+.images {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.images img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #D4AF37;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #D4AF37;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 2px solid #D4AF37;
+    border-radius: 5px;
+}
+
+.btn {
+    background-color: #D4AF37;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #bfa036;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
